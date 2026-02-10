@@ -1,0 +1,83 @@
+# 基础配置
+baseURL = "/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = false
+title = "LeonのBlog"
+theme = "hugo-narrow"
+
+# 中文和 Emoji 支持
+hasCJKLanguage = true
+enableEmoji = true
+
+# 主要内容区域配置
+mainSections = ["posts"]
+
+# 固定链接格式
+[permalinks]
+  posts = "/posts/:slug/"
+  projects = "/projects/:slug/"
+  pages = "/:slug/"
+
+# 分页配置
+[pagination]
+  pagerSize = 6
+  path = "page"
+
+# 分类系统
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+# Markdown 渲染配置
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+  
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    
+    [markup.goldmark.extensions]
+      strikethrough = true
+      
+      [markup.goldmark.extensions.extras]
+        [markup.goldmark.extensions.extras.delete]
+          enable = true
+        [markup.goldmark.extensions.extras.insert]
+          enable = true
+        [markup.goldmark.extensions.extras.mark]
+          enable = true
+        [markup.goldmark.extensions.extras.subscript]
+          enable = true
+        [markup.goldmark.extensions.extras.superscript]
+          enable = true
+  
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = false
+    lineNos = false
+    lineNumbersInTable = false
+    noClasses = false
+    style = "github"
+    tabWidth = 2
+
+# 输出格式
+[outputs]
+  home = ["HTML", "RSS", "JSON", "WebAppManifest"]
+
+# 自定义输出格式
+[outputFormats]
+  [outputFormats.WebAppManifest]
+    mediaType = "application/manifest+json"
+    baseName = "site"
+    isPlainText = true
+
+# Hugo 版本要求
+[module]
+  [module.hugoVersion]
+    extended = true
+    min = "0.146.0"

@@ -1,0 +1,43 @@
+# 基础配置
+baseURL = "/"  # 本地开发用，部署后改为实际域名
+languageCode = "zh-CN"
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = false
+title = "LeonのBlog"  # 改为你的博客名称
+theme = "hugo-narrow"
+
+# 中文和 Emoji 支持
+hasCJKLanguage = true
+enableEmoji = true
+
+# 主要内容区域配置
+mainSections = ["posts"]
+
+# 固定链接格式
+[permalinks]
+  posts = "/posts/:slug/"
+  projects = "/projects/:slug/"
+  pages = "/:slug/"
+
+# 分页配置
+[pagination]
+  pagerSize = 6
+  path = "page"
+
+# 分类系统
+[taxonomies]
+   "tags"
+  series = "markup.table
+    [kethrough = true
+      markup.goldmark.extensions.extras[markup.goldmark.extensions.extras.mark
+        [markup.goldmark.extensions
+    guessSyntax = = ["HTML", "RSS", "ats.WebAppManifest]
+    mediaType = "application/manifest+json"
+    baseName = "site"
+    isPlainText = true
+
+# Hugo 版本要求
+[module]
+  [module.hugoVersion]
+    extended = true
+    min = "0.146.0"

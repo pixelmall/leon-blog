@@ -1,0 +1,12 @@
+cd /storage/emulated/0/Documents/MyBlog
+echo "/public/
+/resources/_gen/
+/hugo_stats.json
+.hugo_build.lock
+.cache/
+/.hugo/
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/" > .gitignore
